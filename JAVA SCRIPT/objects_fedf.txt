@@ -1,0 +1,9 @@
+objects:
+window,console,document,localstorage,sessionStorage,cookies
+
+
+
+how to execute:
+using browser:<script>
+install node js and can be executed from console
+

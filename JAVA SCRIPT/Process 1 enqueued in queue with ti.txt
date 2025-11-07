@@ -1,0 +1,46 @@
+Process 1 enqueued in queue with time quantum 2
+Process 2 enqueued in queue with time quantum 2
+Process 3 enqueued in queue with time quantum 2
+Process 1 dequeued from queue with time quantum 2
+Process 1 is running in high priority queue
+Process 1 enqueued in queue with time quantum 4
+Process 2 dequeued from queue with time quantum 2
+Process 2 is running in high priority queue
+Process 2 enqueued in queue with time quantum 4
+Process 3 dequeued from queue with time quantum 2
+Process 3 is running in high priority queue
+Process 3 enqueued in queue with time quantum 4
+Process 1 dequeued from queue with time quantum 4
+Process 1 is running in medium priority queue
+Process 1 enqueued in queue with time quantum 8
+Process 2 dequeued from queue with time quantum 4
+Process 2 is running in medium priority queue
+Process 2 enqueued in queue with time quantum 8
+Process 3 dequeued from queue with time quantum 4
+Process 3 is running in medium priority queue
+Process 3 enqueued in queue with time quantum 8
+Process 1 dequeued from queue with time quantum 8
+Process 1 is running in low priority queue
+Process 1 finished execution
+Process 2 dequeued from queue with time quantum 8
+Process 2 is running in low priority queue
+Process 2 enqueued in queue with time quantum 8
+Process 3 dequeued from queue with time quantum 8
+Process 3 is running in low priority queue
+Process 3 enqueued in queue with time quantum 8
+Process 2 dequeued from queue with time quantum 8
+Process 2 is running in low priority queue
+Process 2 finished execution
+Process 3 dequeued from queue with time quantum 8
+Process 3 is running in low priority queue
+Process 3 enqueued in queue with time quantum 8
+Process 3 dequeued from queue with time quantum 8
+Process 3 is running in low priority queue
+Process 3 finished execution
+Process	Duration	Waiting Time	Turnaround Time
+1	10		12		22
+2	20		24		44
+3	30		30		60
+
+Average Waiting Time: 22.00
+Average Turnaround Time: 42.00
